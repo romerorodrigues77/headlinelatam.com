@@ -15,6 +15,7 @@
 - [Home](https://headlinelatam.com/): funds, Latin America portfolio, press, São Paulo team, projects and contact.
 - [Início, em português](https://headlinelatam.com/pt/): the same page in Brazilian Portuguese.
 - [Inicio, en español](https://headlinelatam.com/es/): the same page in neutral Latin American Spanish.
+- [Brazil's AI Ecosystem Report 2026](https://headlinelatam.com/ai-research/): Headline's mapping of 475 Brazilian AI startups and US$2.1B in confirmed equity, with the full report and an explorable database.
 
 ## Related
 
