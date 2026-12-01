@@ -183,6 +183,16 @@
   /* hero */
   .hero{padding:clamp(56px,9vw,128px) 0 clamp(48px,6vw,80px);border-top:0}
   .hero h1{max-width:9.8em;margin:18px 0 28px}
+  .hero-grid{display:grid;gap:40px}
+  @media(min-width:1000px){.hero-grid{grid-template-columns:minmax(0,1.45fr) minmax(320px,.8fr);gap:56px;align-items:center}.hero h1{font-size:clamp(44px,5vw,72px)}}
+  .report{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 26px 26px;display:grid;gap:14px;align-content:start;position:relative;overflow:hidden}
+  .report:before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--green)}
+  .report h2{font-size:clamp(26px,2.4vw,32px);line-height:1.08;margin:0}
+  .report ol{margin:0;padding:0;list-style:none;display:grid;gap:10px;counter-reset:k}
+  .report li{counter-increment:k;display:grid;grid-template-columns:30px 1fr;gap:6px;font-size:15px;line-height:1.4;color:var(--ink-2);border-top:1px solid var(--line);padding-top:10px}
+  .report li b{color:var(--ink)}
+  .report li:before{content:counter(k,decimal-leading-zero);font-weight:800;color:var(--grey)}
+  .report .btn{justify-self:start;margin-top:4px}
   .hero h1 em{font-style:italic;font-weight:500;background:linear-gradient(transparent 62%,var(--green) 62%,var(--green) 92%,transparent 92%)}
   .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
   .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
@@ -353,6 +363,8 @@
 
 <section class="hero">
   <div class="wrap">
+   <div class="hero-grid">
+   <div class="hero-main">
     <p class="eyebrow">Headline · São Paulo · Latin America</p>
     <h1>Early-stage venture capital for Latin America, with a <em>global wingspan</em>.</h1>
     <p class="lede">We are the São Paulo team of Headline, a global venture firm with offices in San Francisco, Berlin, Paris, London, Hamburg, Luxembourg, Taipei and Tokyo. We back founders from Seed to Series B across Brazil and Latin America, and connect them to Headline's network in the United States, Europe and Asia.</p>
@@ -360,6 +372,14 @@
       <a class="btn btn-solid" href="#contact">Pitch us</a>
       <a class="btn btn-ghost ext" href="https://headline.com/portfolio" target="_blank" rel="noopener">Global portfolio</a>
     </div>
+   </div>
+    <aside class="report" aria-labelledby="report-title">
+      <p class="eyebrow">New · 475 AI startups mapped</p>
+      <h2 id="report-title">Brazil’s AI Ecosystem Report 2026</h2>
+      <ol><li><span><b>94%</b> of the capital raised by Brazilian AI startups in 2026 went to AI-native companies.</span></li><li><span><b>US$ 449M</b> raised by August 2026, already more than all of 2025 (US$ 285M).</span></li><li><span>AI-native startups reach Seed <b>4 years earlier</b>, with checks <b>3.4x larger</b>.</span></li></ol>
+      <a class="btn btn-solid" href="/ai-research/">Read the report and explore the data</a>
+    </aside>
+   </div>
     <div class="stats">
       <div class="stat"><b>2012</b><span>Investing in Brazil since, first as Redpoint eventures, now as Headline</span></div>
       <div class="stat"><b>R$ 2.1 bi</b><span>Under management across five Latin America funds</span></div>
